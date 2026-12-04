@@ -1,0 +1,16 @@
+﻿# Node / React / Vite
+node_modules/
+dist/
+.env
+.env.local
+
+# .NET / C#
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
