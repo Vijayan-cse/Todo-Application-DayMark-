@@ -1,4 +1,4 @@
-const API_BASE = 'http://localhost:5000/api/tasks'
+const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:5000/api/tasks'
 
 async function request(url, options = {}) {
   const response = await fetch(url, {
